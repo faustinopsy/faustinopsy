@@ -56,9 +56,9 @@ Aqui estão alguns dos meus projetos mais relevantes:
 - **YouTube:** [youtube.com/faustinopsy](https://www.youtube.com/faustinopsy)  
 - **Postagens:** [faustinopsy.medium.com](https://faustinopsy.medium.com)  
 - **Site:** [faustinopsy.com](https://faustinopsy.com)
-- **Etecanos:** [faustinopsy.com](https://etecanos.com)
-- **LogicaBR:** [faustinopsy.com](https://logicabr.dev)
-- **PyPlaca:** [faustinopsy.com](https://pyplaca.com)
+- **Etecanos:** [Etecanos.com](https://etecanos.com)
+- **LogicaBR:** [LogicaBR.com](https://logicabr.dev)
+- **PyPlaca:** [PyPlaca.com](https://pyplaca.com)
 
 ---
 
